@@ -38,12 +38,20 @@ where
 \gamma=\frac{\sqrt{2m}}{\hbar}\int_{r_1}^{r_2}\sqrt{V(r)-E}\,dr
 \end{equation*}
 
-Factor out $\sqrt E$ to obtain
-\begin{align*}
-\gamma&=\frac{\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{V(r)}{E}-1}\,dr
-\\[1ex]
-&=\frac{\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{r_2}{r}-1}\,dr
-\end{align*}
+Factor out $\sqrt E$.
+\begin{equation*}
+\gamma=\frac{\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{V(r)}{E}-1}\,dr
+\end{equation*}
+
+By the substitution
+\begin{equation*}
+\frac{V(r)}{E}=\frac{V(r)}{V(r_2)}=\frac{r_2}{r_1}
+\end{equation*}
+
+we have
+\begin{equation*}
+\gamma=\frac{\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{r_2}{r}-1}\,dr
+\end{equation*}
 
 Apply change of variable from $r$ to $u$ where
 \begin{align*}
