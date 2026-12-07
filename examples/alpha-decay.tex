@@ -1,0 +1,192 @@
+\input{preamble}
+
+\section*{Alpha decay}
+
+Let $V(r_1)$ be the Coulomb potential for an alpha particle at the edge of a nucleus.
+\begin{equation*}
+V(r_1)=\frac{2Z\alpha\hbar c}{r_1}
+\end{equation*}
+
+The product $2Z$ comes from two protons in the alpha particle
+and $Z$ protons in the nucleus.
+
+\bigskip
+Let $E$ be the energy of the alpha particle.
+By experiment it is known that
+\begin{equation*}
+V(r_1)>E
+\end{equation*}
+
+Hence alpha decay is a tunneling problem.
+
+\bigskip
+Let $r_2$ be the radius such that
+\begin{equation*}
+V(r_2)=\frac{2Z\alpha\hbar c}{r_2}=E
+\end{equation*}
+
+Using the WKB approximation we have for tunneling probability $T$
+\begin{equation*}
+\log T=-\frac{2\sqrt{2m}}{\hbar}\int_{r_1}^{r_2}\sqrt{V(r)-E}\,dr
+\end{equation*}
+
+Factor out $\sqrt E$.
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{V(r)}{E}-1}\,dr
+\end{equation*}
+
+Substitute
+\begin{equation*}
+\frac{V(r)}{E}=\frac{V(r)}{V(r_2)}
+=\frac{r_2}{r}
+\end{equation*}
+
+to obtain
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\int_{r_1}^{r_2}\sqrt{\frac{r_2}{r}-1}\,dr
+\end{equation*}
+
+Let $u$ be a change of variable such that
+\begin{equation*}
+r=r_2\sin^2u
+\end{equation*}
+
+It follows that for measure $dr$
+\begin{equation*}
+dr=2r_2\sin u\cos u
+\end{equation*}
+
+By inverting the relation between $r$ and $u$
+\begin{equation*}
+u=\arcsin\sqrt{r/r_2}
+\end{equation*}
+
+Hence the limits transform as
+\begin{align*}
+u_1&=u\Big|_{r=r_1}=\arcsin\sqrt{r_1/r_2}
+\\[1ex]
+u_2&=u\Big|_{r=r_2}=\arcsin 1=\frac{\pi}{2}
+\end{align*}
+
+By change of variable
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2\int_{u_1}^{u_2}
+\sqrt{\frac{1}{\sin^2u}-1}\,\sin u\cos u\,du
+\end{equation*}
+
+Move $\sin u$ inside the square root.
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2\int_{u_1}^{u_2}\sqrt{1-\sin^2u}\,\cos u\,du
+\end{equation*}
+
+By the identity $\sqrt{1-\sin^2u}=\cos u$
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2\int_{u_1}^{u_2}\cos^2u\,du
+\end{equation*}
+
+Solve the integral.
+\begin{equation*}
+\log T=\left.
+-\frac{2\sqrt{2mE}}{\hbar}\,2r_2\left(\frac{u}{2}+\frac{\sin(2u)}{4}\right)
+\right|_{u=u_1}^{u=u_2}
+\end{equation*}
+
+Evaluate the limits.
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2
+\left(
+\frac{\pi}{4}
+-\frac{1}{2}\arcsin\sqrt{r_1/r_2}
+-\frac{1}{4}\sin\left(2\arcsin\sqrt{r_1/r_2}\,\right)
+\right)
+\end{equation*}
+
+By the identities
+\begin{equation*}
+\sin(2x)=2\sin x\cos x
+\end{equation*}
+
+and
+\begin{equation*}
+\cos(\arcsin x)=\sqrt{1-x^2}
+\end{equation*}
+
+the sine term simplifies as
+\begin{equation*}
+\frac{1}{4}\sin\left(2\arcsin\sqrt{r_1/r_2}\,\right)
+=\frac{1}{2}\sqrt{r_1/r_2}\sqrt{1-r_1/r_2}
+\end{equation*}
+
+Hence
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2
+\left(
+\frac{\pi}{4}
+-\frac{1}{2}\arcsin\sqrt{r_1/r_2}
+-\frac{1}{2}\sqrt{r_1/r_2}\sqrt{1-r_1/r_2}\,
+\right)
+\end{equation*}
+
+By experimental evidence the ratio $r_1/r_2$ is small enough to allow the approximations
+\begin{equation*}
+\arcsin\sqrt{r_1/r_2}\approx\sqrt{r_1/r_2}
+\end{equation*}
+
+and
+\begin{equation*}
+\sqrt{r_1/r_1}\sqrt{1-r_1/r_2}\approx\sqrt{r_1/r_2}
+\end{equation*}
+
+Hence $\log T$ can be approximated as
+\begin{equation*}
+\log T=-\frac{2\sqrt{2mE}}{\hbar}\,2r_2
+\left(\frac{\pi}{4}-\sqrt{r_1/r_2}\right)
+\end{equation*}
+
+Rewrite as
+\begin{equation*}
+\log T=-\frac{\sqrt{2mE}}{\hbar}
+\left(\pi r_2-4\sqrt{r_1r_2}\right)
+\end{equation*}
+
+Substitute
+\begin{equation*}
+r_2=\frac{2Z\alpha\hbar c}{E}
+\end{equation*}
+
+to obtain
+\begin{equation*}
+\log T=-\frac{\sqrt{2mE}}{\hbar}
+\left(\frac{2\pi Z\alpha\hbar c}{E}-4\sqrt{r_1\frac{2Z\alpha\hbar c}{E}}\right)
+\end{equation*}
+
+Leading $\sqrt E$ cancels as
+\begin{equation*}
+\log T=-\frac{\sqrt{2m}}{\hbar}
+\left(\frac{2\pi Z\alpha\hbar c}{\sqrt E}-4\sqrt{r_12Z\alpha\hbar c}\right)
+\end{equation*}
+
+Simplify as
+\begin{equation*}
+\log T=-\frac{\sqrt{2m}\,2\pi Z\alpha c}{\sqrt E}+8\sqrt{\frac{mr_1Z\alpha c}{\hbar}}
+\end{equation*}
+
+Half-life $\tau_{1/2}$ is proportional to the inverse of tunneling probability $T$.
+\begin{equation*}
+\tau_{1/2}=\frac{\beta}{T}
+\end{equation*}
+
+Taking log of both sides
+\begin{equation*}
+\log\tau_{1/2}=\log\beta
++\frac{\sqrt{2m}\,2\pi Z\alpha c}{\sqrt E}-8\sqrt{\frac{mr_1Z\alpha c}{\hbar}}
+\end{equation*}
+
+By ordinary least squares fitting of experimental data
+\begin{equation*}
+\log\beta=-55.2
+\end{equation*}
+
+\href{https://georgeweigt.github.io/examples/alpha-decay-demo.html}{Eigenmath script}
+
+\end{document}
