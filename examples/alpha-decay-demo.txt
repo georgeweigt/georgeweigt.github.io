@@ -83,12 +83,12 @@ Y = log(tau)
 
 Yerr = Y - YlogT
 
-Ybeta = sum(Yerr) / dim(Yerr)
-Ybeta
+Ylogbeta = sum(Yerr) / dim(Yerr)
+Ylogbeta
 
 "Coefficient of determination (R squared)"
 
-Yhat = Ybeta + YlogT
+Yhat = Ylogbeta + YlogT
 
 Ybar = sum(Y) / dim(Y)
 
