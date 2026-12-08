@@ -39,7 +39,7 @@ tau = (
 7.54 10^4 years,  -- Th230
 1.40 10^10 years) -- Th232
 
--- parent mass
+-- parent mass in u (unified atomic mass unit)
 
 M1 = (
 228.031369,  -- U228
@@ -53,7 +53,7 @@ M1 = (
 230.0331323, -- Th230
 232.0380536) -- Th232
 
--- daughter mass
+-- daughter mass in u
 
 M2 = (
 224.021466,  -- Th224
@@ -67,12 +67,16 @@ M2 = (
 226.0254082, -- 226Ra
 228.0310686) -- 228Ra
 
--- helium mass (electron masses cancel)
+-- helium mass in u (electron masses cancel)
+
 M3 = 4.00260325413
 
--- energy of alpha particle in joules
+-- convert mass difference to kinetic energy of alpha particle
+
 u = 1.66053906892 10^(-27) kilogram
 E = (M1 - M2 - M3) u c^2
+
+-- r0 is Fermi radius
 
 r0 = 1.2 10^(-15) meter
 r1 = r0 A^(1/3)
