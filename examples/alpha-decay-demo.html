@@ -81,19 +81,21 @@ E = (M1 - M2 - M3) u c^2
 r0 = 1.2 10^(-15) meter
 r1 = r0 A^(1/3)
 
-YlogT = sqrt(2 m) 2 float(pi) Z alpha c / sqrt(E) -
-        8 sqrt(m r1 Z alpha c / hbar)
+-- T is minus log of tunneling probability
+
+T = sqrt(2 m) 2 float(pi) Z alpha c / sqrt(E) -
+    8 sqrt(m r1 Z alpha c / hbar)
 
 Y = log(tau)
 
-Yerr = Y - YlogT
+-- B is log beta
 
-Ylogbeta = sum(Yerr) / dim(Yerr)
-Ylogbeta
+B = sum(Y - T) / dim(Y)
+B
 
 "Coefficient of determination (R squared)"
 
-Yhat = Ylogbeta + YlogT
+Yhat = B + T
 
 Ybar = sum(Y) / dim(Y)
 
