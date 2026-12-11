@@ -2,24 +2,32 @@
 
 \section*{Angular momentum 2}
 
-The cross product in $\mathbf L=\mathbf r\times\mathbf p$
-demands rectangular coordinates.
-Hence for a wavefunction $\psi$ in spherical coordinates,
-vectors $\mathbf r$ and $\mathbf p$
-must be transformed in $\mathbf L\psi$.
+We seek operator $\mathbf L$ for wave functions that use spherical coordinates $\psi(r,\theta,\phi)$.
 
 \bigskip
-Vector $\mathbf r$ transforms as
+In spherical coordinates
 \begin{equation*}
-\mathbf r=\begin{pmatrix}x\\y\\z\end{pmatrix}
-=\begin{pmatrix}
-r\sin\theta\cos\phi
-\\
-r\sin\theta\sin\phi
-\\
-r\cos\theta
-\end{pmatrix}
+\mathbf r=r\mathbf e_r
 \end{equation*}
+
+and
+\begin{equation*}
+\mathbf p=-i\hbar\nabla
+=-i\hbar\left(
+\mathbf e_r\frac{\partial}{\partial r}
++\mathbf e_\theta\frac{1}{r}\frac{\partial}{\partial\theta}
++\mathbf e_\phi\frac{1}{r\sin\theta}\frac{\partial}{\partial\phi}
+\right)
+\end{equation*}
+
+Operator $\mathbf r$ transforms to rectangular coordinates as
+\begin{align*}
+x&=r\sin\theta\cos\phi
+\\
+y&=r\sin\theta\sin\phi
+\\
+z&=r\cos\theta
+\end{align*}
 
 To transform $\mathbf p$ we have by the chain rule
 \begin{align*}
@@ -51,7 +59,7 @@ To transform $\mathbf p$ we have by the chain rule
 -\frac{\sin\theta}{r}\frac{\partial}{\partial\theta}
 \end{align*}
 
-Hence
+It follows that
 \begin{align*}
 p_x&=-i\hbar\frac{\partial}{\partial x}=-i\hbar\left(
 \sin\theta\cos\phi\frac{\partial}{\partial r}
@@ -71,21 +79,7 @@ p_z&=-i\hbar\frac{\partial}{\partial z}=-i\hbar\left(
 \right)
 \end{align*}
 
-Using the transformed coordinates
-\begin{align*}
-%
-%x = r sin(theta) cos(phi)
-%y = r sin(theta) sin(phi)
-%z = r cos(theta)
-%
-x&=r\sin\theta\cos\phi
-\\
-y&=r\sin\theta\sin\phi
-\\
-z&=r\cos\theta
-\end{align*}
-
-we have in spherical coordinates
+Hence in spherical coordinates
 \begin{align*}
 %
 %Lx(f) = i hbar (sin(phi) d(f,theta) +
@@ -121,33 +115,14 @@ L^2={L_x}^2+{L_y}^2+{L_z}^2=-\hbar^2\left(
 \right)
 \end{equation*}
 
-\href{https://georgeweigt.github.io/examples/angular-momentum-3-demo.html}{Eigenmath script}
-
-\subsubsection*{Note}
-
-The following construction is from section 4.3.2 of Griffiths and Schroeter.
-
-\bigskip
-Noting that in spherical coordinates
-\begin{equation*}
-\mathbf r=r\mathbf e_r
-\end{equation*}
-
-and
-\begin{equation*}
-\nabla=\mathbf e_r\frac{\partial}{\partial r}
-+\mathbf e_\theta\frac{1}{r}\frac{\partial}{\partial\theta}
-+\mathbf e_\phi\frac{1}{r\sin\theta}\frac{\partial}{\partial\phi}
-\end{equation*}
-
-we have for angular momentum $\mathbf L$
+From Griffiths and Schroeter \S4.3.2 here is another way to get the same result.
 \begin{equation*}
 \mathbf L=-i\hbar(\mathbf r\times\nabla)
-=-i\hbar\left[
+=-i\hbar\left(
 r(\mathbf e_r\times\mathbf e_r)\frac{\partial}{\partial r}
-+(\mathbf e_r\times\mathbf e_\theta)\frac{\partial}{\partial\theta}
-+(\mathbf e_r\times\mathbf e_\phi)\frac{1}{\sin\theta}\frac{\partial}{\partial\phi}
-\right]
++r(\mathbf e_r\times\mathbf e_\theta)\frac{1}{r}\frac{\partial}{\partial\theta}
++r(\mathbf e_r\times\mathbf e_\phi)\frac{1}{r\sin\theta}\frac{\partial}{\partial\phi}
+\right)
 \end{equation*}
 
 In rectangular coordinates
@@ -159,7 +134,8 @@ In rectangular coordinates
 \sin\theta\sin\phi
 \\
 \cos\theta
-\end{pmatrix},\quad
+\end{pmatrix}
+\qquad
 %etheta = (cos(theta) cos(phi), cos(theta) sin(phi), -sin(theta))
 \mathbf e_\theta=\begin{pmatrix}
 \cos\theta\cos\phi
@@ -167,7 +143,8 @@ In rectangular coordinates
 \cos\theta\sin\phi
 \\
 -\sin\theta
-\end{pmatrix},\quad
+\end{pmatrix}
+\qquad
 %ephi = (-sin(phi), cos(phi), 0)
 \mathbf e_\phi=\begin{pmatrix}
 -\sin\phi
@@ -187,7 +164,7 @@ The cross products simplify as
 \mathbf e_r\times\mathbf e_\phi&=-\mathbf e_\theta
 \end{align*}
 
-Angular momentum $\mathbf L$ reduces to
+Operator $\mathbf L$ simplifies as
 \begin{equation*}
 \mathbf L=-i\hbar\left(
 \mathbf e_\phi\frac{\partial}{\partial\theta}
@@ -195,7 +172,7 @@ Angular momentum $\mathbf L$ reduces to
 \right)
 \end{equation*}
 
-Substitute for the basis vectors.
+Substitute for $\mathbf e_\theta$ and $\mathbf e_\phi$.
 \begin{equation*}
 \mathbf L=-i\hbar
 \begin{pmatrix}
@@ -227,5 +204,7 @@ L_y&=i\hbar\left(-\cos\phi\frac{\partial}{\partial\theta}
 \\[1ex]
 L_z&=-i\hbar\frac{\partial}{\partial\phi}
 \end{align*}
+
+\href{https://georgeweigt.github.io/examples/angular-momentum-2-demo.html}{Eigenmath script}
 
 \end{document}
