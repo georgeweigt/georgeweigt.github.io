@@ -15,42 +15,53 @@ L_z&=-i\hbar\frac{\partial}{\partial\phi}
 
 and
 \begin{equation*}
-L^2=L_x^2+L_y^2+L_z^2
-=-\hbar^2\left(\frac{\partial^2}{\partial\theta^2}
+L^2=-\hbar^2\left(\frac{\partial^2}{\partial\theta^2}
 +\frac{\cos\theta}{\sin\theta}\frac{\partial}{\partial\theta}
 +\frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right)
 \end{equation*}
 
-Recall that for spherical harmonic $Y_{lm}(\theta,\phi)$
+Recall that $L_zY_{lm}(\theta,\phi)$ has eigenvalue $m\hbar$.
 \begin{equation*}
-L_zY_{lm}=m\hbar Y_{lm}
+L_zY_{lm}(\theta,\phi)=m\hbar Y_{lm}(\theta,\phi)
 \end{equation*}
 
-Let $\chi_+$ and $\chi_-$ be spin basis states such that
+Recall that $S_z$ has eigenvalues $\pm\frac{\hbar}{2}$.
 \begin{equation*}
-\chi_+=\begin{pmatrix}1\\0\end{pmatrix},
-\quad
-\chi_-=\begin{pmatrix}0\\1\end{pmatrix}
+S_z\begin{pmatrix}1\\0\end{pmatrix}=\frac{\hbar}{2}
+\qquad
+S_z\begin{pmatrix}0\\1\end{pmatrix}=-\frac{\hbar}{2}
 \end{equation*}
 
-Then for $\Psi=Y_{lm}\chi_+$ we have
+Let $\Psi$ be the eigenstate
+\begin{equation*}
+\Psi=Y_{lm}(\theta,\phi)\begin{pmatrix}1\\0\end{pmatrix}
+\end{equation*}
+
+Then $J_z\Psi$ has eigenvalue $\left(m+\tfrac{1}{2}\right)\hbar$.
 \begin{align*}
 J_z\Psi
 &=L_z\Psi+S_z\Psi
 \\
 &=m\hbar\Psi+\tfrac{1}{2}\hbar\Psi
 \\
-&=\left(m+\tfrac{1}{2}\right)\hbar\Psi\tag{1}
+&=\left(m+\tfrac{1}{2}\right)\hbar\Psi
+\tag{1}
 \end{align*}
 
-and for $\Psi=Y_{lm}\chi_-$
+Let $\Psi$ be the eigenstate
+\begin{equation*}
+\Psi=Y_{lm}(\theta,\phi)\begin{pmatrix}0\\1\end{pmatrix}
+\end{equation*}
+
+Then $J_z\Psi$ has eigenvalue $\left(m-\tfrac{1}{2}\right)\hbar$.
 \begin{align*}
 J_z\Psi
 &=L_z\Psi+S_z\Psi
 \\
 &=m\hbar\Psi-\tfrac{1}{2}\hbar\Psi
 \\
-&=\left(m-\tfrac{1}{2}\right)\hbar\Psi\tag{2}
+&=\left(m-\tfrac{1}{2}\right)\hbar\Psi
+\tag{2}
 \end{align*}
 
 \href{https://georgeweigt.github.io/examples/addition-of-angular-momentum-2-demo.html}{Eigenmath script}
