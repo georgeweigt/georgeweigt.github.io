@@ -20,17 +20,37 @@ L^2=-\hbar^2\left(\frac{\partial^2}{\partial\theta^2}
 +\frac{1}{\sin^2\theta}\frac{\partial^2}{\partial\phi^2}\right)
 \end{equation*}
 
-Recall that $L_zY_{lm}(\theta,\phi)$ has eigenvalue $m\hbar$.
+Operator $L_z$ has eigenvalue $m\hbar$.
 \begin{equation*}
 L_zY_{lm}(\theta,\phi)=m\hbar Y_{lm}(\theta,\phi)
 \end{equation*}
 
-Recall that $S_z$ has eigenvalues $\pm\frac{\hbar}{2}$.
+\iffalse
+Operator $L^2$ has eigenvalue $l(l+1)\hbar^2$.
 \begin{equation*}
-S_z\begin{pmatrix}1\\0\end{pmatrix}=\frac{\hbar}{2}
-\qquad
-S_z\begin{pmatrix}0\\1\end{pmatrix}=-\frac{\hbar}{2}
+L^2Y_{lm}(\theta,\phi)=l(l+1)\hbar^2Y_{lm}(\theta,\phi)
 \end{equation*}
+\fi
+
+Operator $S_z$ has eigenvalues $\pm\frac{\hbar}{2}$.
+\begin{equation*}
+S_z\begin{pmatrix}1\\0\end{pmatrix}
+=\frac{\hbar}{2}\begin{pmatrix}1\\0\end{pmatrix}
+\qquad
+S_z\begin{pmatrix}0\\1\end{pmatrix}
+=-\frac{\hbar}{2}\begin{pmatrix}0\\1\end{pmatrix}
+\end{equation*}
+
+\iffalse
+Operator $S^2$ has eigenvalue $\frac{3}{4}\hbar^2$.
+\begin{equation*}
+S^2\begin{pmatrix}1\\0\end{pmatrix}
+=\frac{3\hbar^2}{4}\begin{pmatrix}1\\0\end{pmatrix}
+\qquad
+S^2\begin{pmatrix}0\\1\end{pmatrix}
+=\frac{3\hbar^2}{4}\begin{pmatrix}0\\1\end{pmatrix}
+\end{equation*}
+\fi
 
 Let $\Psi$ be the eigenstate
 \begin{equation*}
