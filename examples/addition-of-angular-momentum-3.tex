@@ -5,29 +5,35 @@
 
 \section*{Addition of angular momentum 3}
 
-Let $\Psi$ be an eigenstate of $J^2$.
-Then for total angular momentum quantum number $j$
+Let $\Psi$ be the state
 \begin{equation*}
-J^2\Psi=j(j+1)\hbar^2\Psi
+\Psi=\left(\frac{l+m+1}{2l+1}\right)^{1/2}Y_{lm}\begin{pmatrix}1\\0\end{pmatrix}
++\left(\frac{l-m}{2l+1}\right)^{1/2}Y_{l,m+1}\begin{pmatrix}0\\1\end{pmatrix}
+\qquad
+m\ne l
 \end{equation*}
 
-The following $\Psi$ are eigenstates with $j=l+\frac{1}{2}$.
-\begin{align*}
-\Psi&=Y_{l,l}\chi_+
-\\
-\Psi&=Y_{l,-l}\chi_-
-\end{align*}
+Then $J^2$ has the eigenvalue $j(j+1)\hbar^2$ where $j=l+\frac{1}{2}$.
+\begin{equation*}
+J^2\Psi=j(j+1)\hbar^2\Psi
+\qquad
+j=l+\frac{1}{2}
+\end{equation*}
 
-For $m<l$ the following linear combinations are eigenstates.
-\begin{align*}
-\Psi&=\left(\frac{l+m+1}{2l+1}\right)^{1/2}Y_{lm}\chi_+
-+\left(\frac{l-m}{2l+1}\right)^{1/2}Y_{l,m+1}\chi_-
-& j&=l+\tfrac{1}{2}
-\\
-\Psi&=\left(\frac{l-m}{2l+1}\right)^{1/2}Y_{lm}\chi_+
--\left(\frac{l+m+1}{2l+1}\right)^{1/2}Y_{l,m+1}\chi_-
-& j&=l-\tfrac{1}{2}
-\end{align*}
+Let $\Psi$ be the state
+\begin{equation*}
+\Psi=\left(\frac{l-m}{2l+1}\right)^{1/2}Y_{lm}\begin{pmatrix}1\\0\end{pmatrix}
+-\left(\frac{l+m+1}{2l+1}\right)^{1/2}Y_{l,m+1}\begin{pmatrix}0\\1\end{pmatrix}
+\qquad
+m\ne l
+\end{equation*}
+
+Then $J^2$ has the eigenvalue $j(j+1)\hbar^2$ where $j=l-\frac{1}{2}$.
+\begin{equation*}
+J^2\Psi=j(j+1)\hbar^2\Psi
+\qquad
+j=l-\frac{1}{2}
+\end{equation*}
 
 \href{https://georgeweigt.github.io/examples/addition-of-angular-momentum-3-demo.html}{Eigenmath script}
 
