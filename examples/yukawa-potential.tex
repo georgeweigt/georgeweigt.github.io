@@ -7,8 +7,6 @@ Find $d\sigma$ for the Yukawa potential
 V(r)=-\frac{Ze^2}{4\pi\varepsilon_0r}\exp(-\epsilon r)
 \end{equation*}
 
-\subsubsection*{\S1}
-
 Start with the Born approximation
 \begin{equation*}
 f(\theta,\phi)=-\frac{m}{2\pi\hbar^2}
@@ -78,7 +76,7 @@ Solve the integral over $y$.
 \begin{equation*}
 f(\theta,\phi)=\frac{mZe^2}{4\pi\varepsilon_0\hbar^2}
 \int_0^\infty
-\left[\frac{1}{ikr}\exp(ikry-\epsilon r)\right]_{y=-1}^{y=1}
+\left(\left.\frac{1}{ikr}\exp(ikry-\epsilon r)\right|_{y=-1}^{y=1}\right)
 r\,dr
 \end{equation*}
 
@@ -86,7 +84,9 @@ Cancel $r$ and evaluate the limits.
 \begin{equation*}
 f(\theta,\phi)=\frac{mZe^2}{4\pi\varepsilon_0\hbar^2}\frac{1}{ik}
 \int_0^\infty
-[\exp(ikr-\epsilon r)-\exp(-ikr-\epsilon r)]
+\left(
+\exp(ikr-\epsilon r)-\exp(-ikr-\epsilon r)
+\right)
 \,dr
 \end{equation*}
 
@@ -94,31 +94,31 @@ Solve the integral over $r$.
 \begin{equation*}
 f(\theta,\phi)=\frac{mZe^2}{4\pi\varepsilon_0\hbar^2}
 \frac{1}{ik}
-\left[
+\left.\left(
 \frac{1}{ik-\epsilon}
 \exp(ikr-\epsilon r)
 +\frac{1}{ik+\epsilon}
 \exp(-ikr-\epsilon r)
-\right]_{r=0}^{r=\infty}
+\right)\right|_{r=0}^{r=\infty}
 \end{equation*}
 
 Evaluate the limits. The exponentials vanish at the upper limit.
 \begin{equation*}
 f(\theta,\phi)=\frac{mZe^2}{4\pi\varepsilon_0\hbar^2}
 \frac{1}{ik}
-\left[
+\left(
 -\frac{1}{ik-\epsilon}
 -\frac{1}{ik+\epsilon}
-\right]
+\right)
 \end{equation*}
 
 By the identity
 \begin{equation*}
 \frac{1}{ik}
-\left[
+\left(
 -\frac{1}{ik-\epsilon}
 -\frac{1}{ik+\epsilon}
-\right]
+\right)
 =\frac{2}{k^2+\epsilon^2}
 \tag{1}
 \end{equation*}
@@ -131,29 +131,37 @@ f(\theta,\phi)=\frac{mZe^2}{2\pi\varepsilon_0\hbar^2(k^2+\epsilon^2)}
 
 Substitute for $k^2$.
 \begin{equation*}
-f(\theta,\phi)=\frac{mZe^2}{2\pi\varepsilon_0[4mE(1-\cos\theta)+\epsilon^2\hbar^2]}
+f(\theta,\phi)=\frac{mZe^2}{2\pi\varepsilon_0\left(4mE(1-\cos\theta)+\epsilon^2\hbar^2\right)}
 \end{equation*}
 
 Hence
 \begin{equation*}
 \frac{d\sigma}{d\Omega}
 =|f(\theta,\phi)|^2
+=\left(
+\frac{mZe^2}{2\pi\varepsilon_0\left(4mE(1-\cos\theta)+\epsilon^2\hbar^2\right)}
+\right)^2
 \end{equation*}
 
-\subsubsection*{\S2}
-For $\epsilon=0$ the scattering amplitude simplifies as
+Let $\epsilon=0$.
+The scattering amplitude simplifies as
 \begin{equation*}
 f(\theta,\phi)=\frac{Ze^2}{8\pi\varepsilon_0E(1-\cos\theta)}
 \end{equation*}
 
 Substitute $e^2=4\pi\varepsilon_0\alpha\hbar c$ to obtain
+the amplitude for Rutherford scattering.
 \begin{equation*}
 f(\theta,\phi)=\frac{Z\alpha\hbar c}{2E(1-\cos\theta)}
 \end{equation*}
 
-which is the amplitude for Rutherford scattering.
+Hence for Rutherford scattering
+\begin{equation*}
+\frac{d\sigma}{d\Omega}
+=|f(\theta,\phi)|^2
+=\left(\frac{Z\alpha\hbar c}{2E(1-\cos\theta)}\right)^2
+\end{equation*}
 
-\bigskip
 \href{https://georgeweigt.github.io/examples/yukawa-potential-demo.html}{Eigenmath script}
 
 \end{document}
