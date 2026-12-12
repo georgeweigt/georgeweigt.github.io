@@ -2,12 +2,12 @@
 
 \section*{Yukawa potential}
 
-Find $d\sigma$ for the Yukawa potential
+Let $V(r)$ be the Yukawa potential
 \begin{equation*}
 V(r)=-\frac{Ze^2}{4\pi\varepsilon_0r}\exp(-\epsilon r)
 \end{equation*}
 
-Start with the Born approximation
+Find the scattering amplitude $f(\theta,\phi)$ from the Born approximation
 \begin{equation*}
 f(\theta,\phi)=-\frac{m}{2\pi\hbar^2}
 \int\exp(i\mathbf k\cdot\mathbf r)V(\mathbf r)\,d\mathbf r
@@ -20,10 +20,10 @@ where $\mathbf k$ is momentum transfer
 
 and
 \begin{equation*}
-k^2=|\mathbf k|^2=\frac{4mE(1-\cos\theta)}{\hbar^2}
+k^2=\mathbf k\cdot\mathbf k=\frac{4mE(1-\cos\theta)}{\hbar^2}
 \end{equation*}
 
-Convert to polar coordinates.
+Expand the integral in polar coordinates.
 \begin{equation*}
 f(\theta,\phi)
 =-\frac{m}{2\pi\hbar^2}
@@ -134,28 +134,17 @@ Substitute for $k^2$.
 f(\theta,\phi)=\frac{mZe^2}{2\pi\varepsilon_0\left(4mE(1-\cos\theta)+\epsilon^2\hbar^2\right)}
 \end{equation*}
 
-Hence
-\begin{equation*}
-\frac{d\sigma}{d\Omega}
-=|f(\theta,\phi)|^2
-=\left(
-\frac{mZe^2}{2\pi\varepsilon_0\left(4mE(1-\cos\theta)+\epsilon^2\hbar^2\right)}
-\right)^2
-\end{equation*}
-
-Let $\epsilon=0$.
-The scattering amplitude simplifies as
+Let $\epsilon\rightarrow0$ to obtain the amplitude for Rutherford scattering.
 \begin{equation*}
 f(\theta,\phi)=\frac{Ze^2}{8\pi\varepsilon_0E(1-\cos\theta)}
 \end{equation*}
 
-Substitute $e^2=4\pi\varepsilon_0\alpha\hbar c$ to obtain
-the amplitude for Rutherford scattering.
+Substitute $e^2=4\pi\varepsilon_0\alpha\hbar c$.
 \begin{equation*}
 f(\theta,\phi)=\frac{Z\alpha\hbar c}{2E(1-\cos\theta)}
 \end{equation*}
 
-Hence for Rutherford scattering
+The cross section is $|f(\theta,\phi)|^2$.
 \begin{equation*}
 \frac{d\sigma}{d\Omega}
 =|f(\theta,\phi)|^2
