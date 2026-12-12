@@ -69,17 +69,17 @@ is the average of spin states.
 =\frac{1}{2}\sum_{a=1}^2\sum_{b=1}^2\left|\mathcal{M}_{ab}\right|^2
 \end{equation*}
 
-The Casimir trick uses matrix arithmetic to sum over spin states.
+Equivalently the Casimir trick uses matrix arithmetic to sum over spin states.
 \begin{equation*}
 \langle\vert\mathcal{M}\vert^2\rangle
 =\frac{1}{2}\left(\frac{Z\alpha}{q^2}\right)^2
-\operatorname{Tr}\left[(\slashed{p}_1+m)\gamma^0(\slashed{p}_2+m)\gamma^0\right]
+\operatorname{Tr}\left((\slashed{p}_1+m)\gamma^0(\slashed{p}_2+m)\gamma^0\right)
 \end{equation*}
 
-The result is
+The result for both methods is
 \begin{equation*}
 \langle\vert\mathcal{M}\vert^2\rangle
-=\left(\frac{Z\alpha}{q^2}\right)^2\left[4m^2+2p^2(\cos\theta+1)\right]
+=\left(\frac{Z\alpha}{q^2}\right)^2\left(4m^2+2p^2(\cos\theta+1)\right)
 \end{equation*}
 
 Recall that $m\approx0.511\,\text{MeV}$.
@@ -100,7 +100,7 @@ The differential cross section is equivalent to the expected probability density
 
 Substitute $q^2=2p^2(\cos\theta-1)$ to obtain
 \begin{equation*}
-\frac{d\sigma}{d\Omega}=\left[\frac{mZ\alpha}{p^2(\cos\theta-1)}\right]^2
+\frac{d\sigma}{d\Omega}=\left(\frac{mZ\alpha}{p^2(\cos\theta-1)}\right)^2
 \end{equation*}
 
 Substitute
@@ -110,15 +110,12 @@ p^2=2mE
 
 to obtain
 \begin{equation*}
-\frac{d\sigma}{d\Omega}=\left[\frac{Z\alpha}{2E(\cos\theta-1)}\right]^2
+\frac{d\sigma}{d\Omega}=\left(\frac{Z\alpha}{2E(\cos\theta-1)}\right)^2
 \end{equation*}
 
-where $E$ is kinetic energy (not relativistic energy).
-
-\bigskip
 Restore $\hbar$ and $c$.
 \begin{equation*}
-\frac{d\sigma}{d\Omega}=\left[\frac{Z\alpha\hbar c}{2E(\cos\theta-1)}\right]^2
+\frac{d\sigma}{d\Omega}=\left(\frac{Z\alpha\hbar c}{2E(\cos\theta-1)}\right)^2
 \end{equation*}
 
 \href{https://georgeweigt.github.io/examples/rutherford-scattering-1-demo.html}{Eigenmath script}
