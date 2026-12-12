@@ -1,4 +1,4 @@
-"Yukawa potential"
+"Rutherford scattering 2"
 
 "Verify equation (1)"
 check((-1 / (i k - e) - 1 / (i k + e)) / (i k) == 2 / (k^2 + e^2))
