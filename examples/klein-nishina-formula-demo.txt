@@ -1,5 +1,9 @@
 "Klein-Nishina formula"
 
+kilogram = "kilogram"
+meter = "meter"
+second = "second"
+
 alpha = 7.2973525643 10^(-3)
 c = 299792458.0 meter / second
 e = 1.602176634 10^(-19) coulomb
@@ -10,11 +14,10 @@ me = 9.1093837015 10^(-31) kilogram
 joule = kilogram meter^2 / second^2
 eV = e joule / coulomb
 
-meter = "meter"
 alpha^2 hbar^2 / (me^2 c^2)
 
 R = 1 + E / (me c^2) (1 - cos(theta))
-f = 1/2 (1/R)^2 (R + 1/R - sin(theta)^2)
+f = 1/2 (1/R)^2 (R + 1/R - sin(theta)^2) (cos(theta),sin(theta))
 
 xrange = (-1,1)
 yrange = (-1,1)
@@ -22,20 +25,20 @@ trange = (-pi,pi)
 
 "E = 2.75 eV"
 E = 2.75 eV
-draw(f (cos(theta),sin(theta)), theta)
+draw(f,theta)
 
 "E = 60 keV"
 E = 60000.0 eV
-draw(f (cos(theta),sin(theta)), theta)
+draw(f,theta)
 
 "E = 511 keV"
 E = 511000.0 eV
-draw(f (cos(theta),sin(theta)), theta)
+draw(f,theta)
 
 "E = 1.46 MeV"
 E = 1460000.0 eV
-draw(f (cos(theta),sin(theta)), theta)
+draw(f,theta)
 
 "E = 10 MeV"
 E = 10000000.0 eV
-draw(f (cos(theta),sin(theta)), theta)
+draw(f,theta)
